@@ -3,6 +3,7 @@ queue_rules:
     # PRs can enter the queue after preliminary tests pass
     queue_conditions:
       - check-success = preliminary-tests
+      - "#approved-reviews-by >= 1"
 
     # PRs can merge only after pre-merge tests pass and somebody approved
     merge_conditions:
